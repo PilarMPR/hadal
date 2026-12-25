@@ -1,0 +1,157 @@
+# question id | what the player types | expected answer (several with /) or "no"
+# The first block is the 73 answers that exposed the problems in Outlier's live Wikipedia lookup.
+bird|robin|European robin
+bird|blue tit|Eurasian blue tit
+bird|kiwi|Kiwi
+bird|shoebill|Shoebill
+bird|hoatzin|Hoatzin
+bird|eagle|Eagle
+bird|chicken|Chicken
+mammal|dog|Dog
+mammal|cow|Cattle/Cow
+mammal|pangolin|Pangolin
+mammal|human|Human
+mammal|blue whale|Blue whale
+mammal|tenrec|Tenrec
+mammal|bat|Bat
+sport|football|Association football/Football
+sport|curling|Curling
+sport|chess boxing|Chess boxing
+sport|pesapallo|Pesäpallo
+sport|kabaddi|Kabaddi
+sport|tennis|Tennis
+colour|teal|Teal
+colour|mauve|Mauve
+colour|red|Red
+colour|vermilion|Vermilion
+colour|chartreuse|Chartreuse
+painter_es|Picasso|Pablo Picasso
+painter_es|Dali|Salvador Dalí
+painter_es|Sorolla|Joaquín Sorolla
+painter_es|Remedios Varo|Remedios Varo
+painter_es|Velazquez|Diego Velázquez
+bone|femur|Femur
+bone|stapes|Stapes
+bone|hyoid|Hyoid bone
+bone|skull|Skull
+bone|kneecap|Patella
+spice|cumin|Cumin
+spice|basil|Basil
+spice|sumac|Sumac
+spice|asafoetida|Asafoetida
+spice|salt|Salt
+spice|pepper|Black pepper
+insect|ant|Ant
+insect|bee|Bee
+insect|earwig|Earwig
+insect|mosquito|Mosquito
+insect|weevil|Weevil/Curculionidae
+insect|ladybird|Coccinellidae/Ladybird
+character|Batman|Batman
+character|Gollum|Gollum
+character|Sherlock Holmes|Sherlock Holmes
+character|Hermione|Hermione Granger
+character|Mario|Mario
+boardgame|chess|Chess
+boardgame|catan|Catan
+boardgame|poker|Poker
+boardgame|hnefatafl|Tafl games
+boardgame|uno|Uno
+bird|petirrojo|European robin
+bird|mirlo|Common blackbird
+bird|gorrión|House sparrow/Sparrow/Old World sparrow
+bird|quebrantahuesos|Bearded vulture
+mammal|perro|Dog
+mammal|vaca|Cattle/Cow
+mammal|lince ibérico|Iberian lynx
+mammal|erizo|Hedgehog/European hedgehog
+spice|comino|Cumin
+spice|albahaca|Basil
+spice|azafrán|Saffron
+spice|perejil|Parsley
+insect|hormiga|Ant
+insect|abeja|Bee
+insect|mariquita|Coccinellidae/Ladybird
+insect|tijereta|Earwig
+# More everyday answers, typos and traps
+mammal|elefant|Elephant
+mammal|a horse|Horse
+mammal|cats|Cat
+mammal|gato|Cat
+mammal|eagle|no
+mammal|zzzzz|no
+bird|dog|no
+fish|salmon|Salmon/Atlantic salmon
+fish|tuna|Tuna
+fish|atún|Tuna
+snake|cobra|Cobra/King cobra/Indian cobra
+snake|python|Python/Pythonidae/Ball python
+river|Nile|Nile
+river|Tajo|Tagus
+river|Ebro|Ebro
+mountain|Everest|Mount Everest
+mountain|Teide|Teide
+city|Paris|Paris
+city|Londres|London
+city|Madrid|Madrid
+island|Tenerife|Tenerife
+language|español|Spanish
+language|Spanish language|Spanish
+language|JavaScript|no
+city|Omaha|Omaha
+spanish_town|Toledo|Toledo
+painter_es|Shakira|no
+mammal|horse|Horse
+bird|pigeon|Columbidae
+language|Basque|Basque
+fruit|apple|Apple
+fruit|plátano|Banana
+vegetable|carrot|Carrot
+cheese|manchego|Manchego
+cheese|brie|Brie
+composer|Mozart|Wolfgang Amadeus Mozart
+composer|Falla|Manuel de Falla
+painter|Van Gogh|Vincent van Gogh
+painter|Frida Kahlo|Frida Kahlo
+f1|Alonso|Fernando Alonso
+tennis|Nadal|Rafael Nadal
+philosopher|Platón|Plato
+film|Titanic|Titanic
+film|El padrino|The Godfather
+videogame|Tetris|Tetris
+videogame|Zelda|The Legend of Zelda/The Legend of Zelda: Breath of the Wild/The Legend of Zelda: Ocarina of Time
+band|Beatles|The Beatles
+band|Mecano|Mecano
+instrument|guitar|Guitar
+instrument|violín|Violin
+dogbreed|pastor alemán|German Shepherd
+greek|Zeus|Zeus
+pokemon|Pikachu|Pikachu
+creature|dragon|Dragon
+creature|unicornio|Unicorn
+carbrand|Seat|SEAT
+peace|Obama|Barack Obama
+peace|Cruz Roja|International Committee of the Red Cross
+peace|Malala|Malala Yousafzai
+peace|Gandhi|no
+nobel_lit|García Márquez|Gabriel García Márquez
+nobel_lit|Cela|Camilo José Cela
+band|Héroes del Silencio|Héroes del Silencio
+band|Radiohead|Radiohead
+band|Shakira|no
+city|Sevilla|Seville
+city|Springfield|Springfield/Springfield, Missouri
+spanish_town|Alcorcón|Alcorcón
+spanish_town|Lisboa|no
+battle|Waterloo|Battle of Waterloo
+river|Thames|River Thames
+lake|Baikal|Lake Baikal
+lake|lago Ness|Loch Ness
+mountain|Kilimanjaro|Mount Kilimanjaro
+heritage|Alhambra|Alhambra/Alhambra, Generalife and Albayzín
+cheese|gouda|Gouda cheese
+skyscraper|Empire State|Empire State Building
+hS30|Texas|Texas
+hS30|Nuevo México|New Mexico
+hRAF|Malta|no
+hS11|oro|Gold
