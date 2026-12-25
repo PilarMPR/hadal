@@ -45,7 +45,16 @@ const MARKS = [[40, "the limit for recreational divers", "el límite del buceo r
 /* ==== STATE ==== */
 const KEY = "hadal1", $ = s => document.querySelector(s), esc = s => String(s).replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
 let S = { lang: /^es/i.test(navigator.language || "") ? "es" : "en", mute: false, board: [], run: null };
-try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
+// Saved data is checked field by field: a damaged save, or one written by another page on this address, must not break the game or put code in it
+function tidy(o) {
+  const int = (v, lo, hi) => Number.isInteger(v) && v >= lo && v <= hi, str = v => typeof v === "string" && v.length < 200, list = v => Array.isArray(v) ? v : [], out = { ...S }; if (!o || typeof o !== "object") return out;
+  if (o.lang === "en" || o.lang === "es") out.lang = o.lang; out.mute = o.mute === true;
+  out.board = list(o.board).filter(b => b && int(b.d, -1e4, 1e8) && int(b.a, 0, 1e5) && str(b.n) && str(b.s)).map(b => ({ d: b.d, a: b.a, n: b.n, s: b.s, w: +b.w || 0 })).sort((a, b) => b.d - a.d).slice(0, 20);
+  const r = o.run; if (r && int(r.seed, 0, 2 ** 31) && int(r.turn, 0, 1e5) && int(r.d, -1e4, 1e8) && int(r.b, 0, MAX_BASICS - 1) && int(r.o, 0, MAX_TIMEOUTS - 1) && int(r.sk, 0, SKIPS))
+    out.run = { seed: r.seed, turn: r.turn, d: r.d, b: r.b, o: r.o, sk: r.sk, used: list(r.used).filter(str), log: list(r.log).filter(l => l && str(l.n) && str(l.s) && int(l.t, 1, 6)).map(l => ({ n: l.n, s: l.s, t: l.t })), pid: str(r.pid) ? r.pid : null, end: Math.min(+r.end || 0, Date.now() + TIME * 1000) };
+  return out;
+}
+try { S = tidy(JSON.parse(localStorage.getItem(KEY))); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 const t = () => T[S.lang], L = () => S.lang === "es" ? 1 : 0, m = d => Math.round(d).toLocaleString(S.lang === "es" ? "es-ES" : "en-GB").replace("-", "−") + " m";
 let DATA = [], R = null, P = null, phase = "home", okAt = 0;
